@@ -4,6 +4,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 import { FaLinkedin } from "react-icons/fa6";
 import { FaGithub } from "react-icons/fa";
+import Magnetic from "../../magnetic/magnetic";
 
 function Contact() {
   return (
@@ -22,14 +23,17 @@ function Contact() {
               digital para tu proyecto, hablemos.
             </p>
 
-            <a
-  href="https://wa.me/5491178224026?text=Hola%20Joaquin,%20vi%20tu%20portfolio%20y%20me%20gustaría%20consultarte%20por%20un%20proyecto."
-  target="_blank"
-  rel="noopener noreferrer"
-  className="contact-button"
->
-             < FaWhatsapp /> WhatsApp
-            </a>
+            <Magnetic>
+              <a
+                href="https://wa.me/5491178224026?text=Hola%20Joaquin,%20vi%20tu%20portfolio%20y%20me%20gustaría%20consultarte%20por%20un%20proyecto."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="contact-button"
+              >
+                <FaWhatsapp /> WhatsApp
+              </a>
+            </Magnetic>
+            
           </div>
         </motion.div>
 
@@ -41,7 +45,10 @@ function Contact() {
         >
           <div className="contact-links">
             <a href="mailto:fontqode@gmail.com" className="contact-link">
-              <div className="contact-icon"> < MdEmail /></div>
+              <div className="contact-icon">
+                {" "}
+                <MdEmail />
+              </div>
               <div>
                 <small>Email</small>
                 <p>fontqode@gmail.com</p>
@@ -54,7 +61,10 @@ function Contact() {
               rel="noreferrer"
               className="contact-link"
             >
-              <div className="contact-icon"> < FaLinkedin /> </div>
+              <div className="contact-icon">
+                {" "}
+                <FaLinkedin />{" "}
+              </div>
               <div>
                 <small>LinkedIn</small>
                 <p>Mi perfil profesional</p>
@@ -67,7 +77,10 @@ function Contact() {
               rel="noreferrer"
               className="contact-link"
             >
-              <div className="contact-icon"> < FaGithub /> </div>
+              <div className="contact-icon">
+                {" "}
+                <FaGithub />{" "}
+              </div>
               <div>
                 <small>GitHub</small>
                 <p>Mis proyectos</p>

@@ -2,6 +2,7 @@ import "./Hero.css";
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { FaWhatsapp } from "react-icons/fa";
+import Magnetic from "../../magnetic/magnetic";
 
 const containerVariants = {
   hidden: {},
@@ -84,18 +85,22 @@ function Hero() {
           </motion.p>
 
           <motion.div className="hero-buttons" variants={itemVariants}>
-            <a className="hero-link" href="#projects">
-              Proyectos
-            </a>
+            <Magnetic>
+              <a className="hero-link" href="#projects">
+                Proyectos
+              </a>
+            </Magnetic>
 
-            <a
-              className="hero-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              href="https://wa.me/5491178224026?text=Hola%20Joaquin,%20vi%20tu%20portfolio%20y%20me%20gustaría%20consultarte%20por%20un%20proyecto."
-            >
-              <FaWhatsapp className="wpp-icon" /> WhatsApp
-            </a>
+            <Magnetic>
+              <a
+                className="hero-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://wa.me/5491178224026?text=Hola%20Joaquin,%20vi%20tu%20portfolio%20y%20me%20gustaría%20consultarte%20por%20un%20proyecto."
+              >
+                <FaWhatsapp className="wpp-icon" /> WhatsApp
+              </a>
+            </Magnetic>
           </motion.div>
         </motion.div>
         <motion.div className="hero-profile-wrapper" style={{ y: profileY }}>

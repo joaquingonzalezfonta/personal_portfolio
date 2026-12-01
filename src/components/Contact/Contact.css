@@ -56,6 +56,10 @@
   transition: 0.3s ease;
 }
 
+.magnetic-area {
+  display: inline-flex;
+}
+
 .contact-button span {
   font-size: 20px;
 }
@@ -63,7 +67,6 @@
 .contact-button:hover {
   background: var(--color-accent);
   color: var(--color-background);
-  transform: translateY(-3px);
 }
 
 .contact-links {
