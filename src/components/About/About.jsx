@@ -31,7 +31,7 @@ function About() {
         >
           <article className="fontqode-about">
             <div className="fontqode-content">
-              <h2> FONT QODE </h2>
+              <h2> FONTQODE </h2>
               <p>
                 FONT QODE representa mi enfoque de trabajo: entender las necesidades de cada proyecto y abordarlas con creatividad, compromiso y atención al detalle.
               </p>

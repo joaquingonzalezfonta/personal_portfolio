@@ -37,7 +37,7 @@ function Hero() {
     offset: ["start start", "end start"],
   });
 
-  const profileY = useTransform(scrollYProgress, [0, 1], [0, 150]);
+  const profileY = useTransform(scrollYProgress, [0, 1], ["0px", "150px"]);
 
   return (
     <>
@@ -103,7 +103,10 @@ function Hero() {
             </Magnetic>
           </motion.div>
         </motion.div>
-        <motion.div className="hero-profile-wrapper" style={{ y: profileY }}>
+        <motion.div
+          className="hero-profile-wrapper"
+          style={{ "--hero-profile-y": profileY }}
+        >
           <motion.img
             className="hero-profile"
             src={`${import.meta.env.BASE_URL}img/perfil2.png`}

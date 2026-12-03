@@ -217,6 +217,7 @@
   align-self: end;
   justify-self: end;
   width: min(100%, 480px);
+  transform: translateY(var(--hero-profile-y, 0px));
 }
 
 .hero-profile-wrapper .hero-profile {
@@ -227,6 +228,7 @@
   .hero-profile-wrapper {
     width: min(75%, 360px);
     justify-self: center;
+    transform: none;
   }
 }
 
